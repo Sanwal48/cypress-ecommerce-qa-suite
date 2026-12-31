@@ -1,0 +1,16 @@
+{
+  "name": "cypress-ecommerce-qa-suite",
+  "version": "1.0.0",
+  "description": "Cypress E2E storefront checkout, cart, and responsive QA suite against the public Sauce Demo store.",
+  "private": true,
+  "license": "MIT",
+  "author": "Sanwal Farooq",
+  "scripts": {
+    "test": "cypress run --browser chrome",
+    "test:headed": "cypress open",
+    "test:mobile": "cypress run --browser chrome --config viewportWidth=375,viewportHeight=667"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
